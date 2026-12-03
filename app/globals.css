@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-primary: Arial, sans-serif;
+  --font-display: Arial, sans-serif;
+
+  /* Stridova theme: warm ivory and sand with an oxblood (classic leather) accent, espresso text and mustard highlights */
+  /* Espresso (titles, the "Why" band, the footer), a lighter tone for cards on it, and lines on it */
+  --color-ink: #1e1916;
+  --color-ink-soft: #2a2420;
+  --color-ink-line: #3d342e;
+  /* Oxblood (buttons, highlighted title words, icons), deeper on hover, light on espresso, pale for tints */
+  --color-oxblood: #7a2331;
+  --color-oxblood-deep: #5f1a26;
+  --color-oxblood-light: #e7a4ac;
+  --color-oxblood-soft: #f6e7e6;
+  /* Mustard (stars, the product tags, the second footprint of the logo) */
+  --color-mustard: #e3a82b;
+
+  /* Text */
+  --color-text: #4a403b;
+  --color-text-soft: #5c514b;
+  --color-text-muted: #6f635c;
+  --color-white: #ffffff;
+  --color-white-70: rgba(255, 255, 255, 0.7);
+
+  /* Backgrounds and borders */
+  --color-bg-main: #fbf8f3;
+  /* warm sand: the hero, the products, the reviews and the contact section */
+  --color-bg-sand: #f3ece1;
+  /* Shown on both sides of the page when the screen is wider than 1920px (or the browser is zoomed out). */
+  --color-bg-backdrop: #e7ded1;
+  --color-border: #e9e0d3;
+  --color-border-strong: #d3c6b5;
+
+  /* Shadows and overlays */
+  --color-shadow: rgba(30, 25, 22, 0.12);
+  --color-shadow-strong: rgba(30, 25, 22, 0.26);
+  --color-overlay: rgba(30, 25, 22, 0.5);
+  /* the shade at the bottom of the category photos, under their titles */
+  --color-photo-shade: rgba(30, 25, 22, 0.78);
+  --color-photo-shade-clear: rgba(30, 25, 22, 0);
+  /* the glow under the oxblood buttons */
+  --color-shadow-oxblood: rgba(122, 35, 49, 0.38);
+  /* the oxblood ring around a form field in focus */
+  --color-oxblood-ring: rgba(122, 35, 49, 0.16);
+  /* the frosted chips over photos */
+  --color-glass: rgba(255, 255, 255, 0.9);
+}

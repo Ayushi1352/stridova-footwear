@@ -1,0 +1,671 @@
+{
+  "common": {
+    "theme": {
+      "fonts": {
+        "primary": "var(--font-dm-sans)",
+        "display": "var(--font-bricolage)"
+      }
+    },
+    "metadata": {
+      "title": "Stridova Footwear | Handcrafted Sneakers, Formal Shoes & Boots",
+      "description": "Stridova makes handcrafted sneakers, formal shoes, boots and women's styles with cushioned soles and honest materials, with free size exchanges for 30 days.",
+      "lang": "en"
+    },
+    "company": {
+      "logo": "/images/stridova-logo.png",
+      "logoLight": "/images/stridova-logo-light.png",
+      "logoAlt": "Stridova Footwear Co.",
+      "logoWidth": 820,
+      "logoHeight": 192,
+      "contactItems": [
+        {
+          "id": "phone",
+          "icon": "TbPhone",
+          "title": "Call Us",
+          "lines": [
+            "+1 0000000000"
+          ],
+          "url": "tel:+10000000000"
+        },
+        {
+          "id": "email",
+          "icon": "TbMail",
+          "title": "Email Us",
+          "lines": [
+            "info@xyz.com"
+          ],
+          "url": "mailto:info@xyz.com"
+        },
+        {
+          "id": "address",
+          "icon": "TbMapPin",
+          "title": "Flagship Store",
+          "lines": [
+            "123 Main Street,",
+            "New York, NY 10001"
+          ],
+          "url": "https://www.google.com/maps/search/?api=1&query=123+Main+Street+New+York+NY+10001"
+        },
+        {
+          "id": "hours",
+          "icon": "TbClock",
+          "title": "Store Hours",
+          "lines": [
+            "Mon–Sat: 10am–8pm",
+            "Sun: 11am–6pm"
+          ]
+        }
+      ]
+    },
+    "Footer": {
+      "description": "Handcrafted shoes with cushioned soles and honest materials, made in small batches and built to be worn for years.",
+      "socialLabel": "Follow Stridova",
+      "socialLinks": [
+        {
+          "id": "instagram",
+          "icon": "FaInstagram",
+          "label": "Instagram",
+          "url": "https://www.instagram.com/"
+        },
+        {
+          "id": "facebook",
+          "icon": "FaFacebookF",
+          "label": "Facebook",
+          "url": "https://www.facebook.com/"
+        },
+        {
+          "id": "pinterest",
+          "icon": "FaPinterestP",
+          "label": "Pinterest",
+          "url": "https://www.pinterest.com/"
+        },
+        {
+          "id": "youtube",
+          "icon": "FaYoutube",
+          "label": "YouTube",
+          "url": "https://www.youtube.com/"
+        }
+      ],
+      "linkGroups": [
+        {
+          "id": "company",
+          "title": "Company",
+          "linkIds": [
+            "home",
+            "about",
+            "testimonials",
+            "faq",
+            "#contact"
+          ]
+        },
+        {
+          "id": "shop",
+          "title": "Shop",
+          "linkIds": [
+            "collections",
+            "bestsellers",
+            "why"
+          ]
+        }
+      ],
+      "contactTitle": "Get in Touch",
+      "contactIds": [
+        "phone",
+        "email",
+        "address"
+      ],
+      "copyrightText": "© {year} Stridova Footwear Co. All Rights Reserved. Powered by {poweredBy}.",
+      "poweredBy": {
+        "label": "Lestow",
+        "url": "https://lestow.com/"
+      }
+    }
+  },
+  "categories": {
+    "Footwear": {
+      "sections": {
+        "Header": {
+          "variants": {
+            "FootwearHeader1": {
+              "logoUrl": "/",
+              "homeLabel": "Stridova Footwear — back to top",
+              "navLinks": [
+                {
+                  "id": "home",
+                  "label": "Home",
+                  "url": "#home"
+                },
+                {
+                  "id": "collections",
+                  "label": "Collections",
+                  "url": "#collections"
+                },
+                {
+                  "id": "bestsellers",
+                  "label": "Bestsellers",
+                  "url": "#bestsellers"
+                },
+                {
+                  "id": "about",
+                  "label": "Our Story",
+                  "url": "#about"
+                },
+                {
+                  "id": "why",
+                  "label": "Why Choose Us",
+                  "url": "#why"
+                },
+                {
+                  "id": "testimonials",
+                  "label": "Testimonials",
+                  "url": "#testimonials"
+                },
+                {
+                  "id": "faq",
+                  "label": "FAQ",
+                  "url": "#faq"
+                }
+              ],
+              "buttonText": "Contact Us",
+              "buttonUrl": "#contact",
+              "mainNavLabel": "Main",
+              "mobileNavLabel": "Mobile",
+              "openMenuLabel": "Open menu",
+              "closeMenuLabel": "Close menu"
+            }
+          }
+        },
+        "Hero": {
+          "variants": {
+            "FootwearHero1": {
+              "id": "home",
+              "label": "New season collection",
+              "titleTop": "Step lighter,",
+              "titleAccent": "walk further",
+              "description": "Handcrafted sneakers, formal shoes and boots with cushioned soles and honest leather, made to feel good from the first step to the thousandth.",
+              "primaryButton": {
+                "text": "Shop Bestsellers",
+                "url": "#bestsellers"
+              },
+              "secondaryButton": {
+                "text": "Contact Us",
+                "url": "#contact"
+              },
+              "stats": [
+                {
+                  "id": "pairs",
+                  "value": "1.2L+",
+                  "label": "Pairs sold"
+                },
+                {
+                  "id": "rating",
+                  "value": "4.8/5",
+                  "label": "Average rating"
+                },
+                {
+                  "id": "exchange",
+                  "value": "30 days",
+                  "label": "Free size exchange"
+                }
+              ],
+              "card": {
+                "label": "Bestseller",
+                "title": "Canvas Low Classic",
+                "price": "₹2,499"
+              },
+              "stamp": "Handcrafted • Comfort first • Since 2012 •",
+              "image": "/images/hero-canvas-low.webp",
+              "imageAlt": "A maroon canvas low-top sneaker with a white stripe and white sole floating over a mustard yellow background"
+            }
+          }
+        },
+        "Categories": {
+          "variants": {
+            "FootwearCategories1": {
+              "id": "collections",
+              "label": "Collections",
+              "titleTop": "Find your",
+              "titleAccent": "perfect pair",
+              "description": "From weekend sneakers to boardroom brogues, every style stands on the same comfort-first sole.",
+              "items": [
+                {
+                  "id": "sneakers",
+                  "title": "Sneakers",
+                  "text": "Everyday comfort, street-ready looks",
+                  "image": "/images/category-sneakers.webp",
+                  "imageAlt": "A pair of white sneakers with tan suede heels, one standing on the other, against an orange wall"
+                },
+                {
+                  "id": "formal",
+                  "title": "Formal",
+                  "text": "Oxfords and loafers for the big days",
+                  "image": "/images/category-formal.webp",
+                  "imageAlt": "A pair of brown leather wingtip brogues floating above a wooden table"
+                },
+                {
+                  "id": "boots",
+                  "title": "Boots",
+                  "text": "Built for city streets and cold weather",
+                  "image": "/images/category-boots.webp",
+                  "imageAlt": "A pair of tan leather brogue boots with dark laces on a beige background"
+                },
+                {
+                  "id": "women",
+                  "title": "Women",
+                  "text": "Heels, mules and platforms that stay comfy",
+                  "image": "/images/category-women-sandals.webp",
+                  "imageAlt": "A pair of nude strappy high-heeled sandals with jewelled toe straps lying on an orange surface"
+                }
+              ]
+            }
+          }
+        },
+        "Products": {
+          "variants": {
+            "FootwearProducts1": {
+              "id": "bestsellers",
+              "label": "Bestsellers",
+              "titleTop": "Loved by",
+              "titleAccent": "thousands of feet",
+              "description": "Our most re-ordered styles this season, each one tested for a full day of wear before it reaches you.",
+              "filtersLabel": "Show products by category",
+              "allLabel": "All",
+              "ratingLabel": "Rated {stars} out of 5 from {count} reviews",
+              "detailsText": "Contact Us",
+              "detailsUrl": "#contact",
+              "items": [
+                {
+                  "id": "aero-pulse-runner",
+                  "category": "sneakers",
+                  "tag": "New",
+                  "title": "Aero Pulse Runner",
+                  "text": "Sculpted foam sole · Breathable upper",
+                  "price": "₹4,299",
+                  "stars": 4.9,
+                  "reviews": 186,
+                  "image": "/images/product-aero-pulse.webp",
+                  "imageAlt": "A bright blue and orange running shoe with cut-out panels and a pink air sole on a white background"
+                },
+                {
+                  "id": "heritage-oxford",
+                  "category": "formal",
+                  "tag": "Bestseller",
+                  "title": "Heritage Oxford",
+                  "text": "Full-grain leather · Hand-stitched welt",
+                  "price": "₹5,499",
+                  "stars": 4.8,
+                  "reviews": 342,
+                  "image": "/images/product-heritage-oxford.webp",
+                  "imageAlt": "A pair of brown leather lace-up oxford shoes seen from above on a pale mint background"
+                },
+                {
+                  "id": "rosa-platform",
+                  "category": "women",
+                  "tag": "New",
+                  "title": "Rosa Cross Platform",
+                  "text": "Leather straps · Cork platform",
+                  "price": "₹3,199",
+                  "stars": 4.7,
+                  "reviews": 98,
+                  "image": "/images/product-rosa-platform.webp",
+                  "imageAlt": "A pair of maroon leather cross-strap sandals on light wooden platforms against a pale pink background"
+                },
+                {
+                  "id": "metro-zip-boot",
+                  "category": "boots",
+                  "tag": "Sale",
+                  "title": "Metro Zip Boot",
+                  "text": "Polished leather · Twin side zips",
+                  "price": "₹5,999",
+                  "oldPrice": "₹6,999",
+                  "stars": 4.8,
+                  "reviews": 154,
+                  "image": "/images/product-metro-chelsea.webp",
+                  "imageAlt": "A black leather ankle boot with two silver zips and a block heel on a white table"
+                },
+                {
+                  "id": "prism-street-runner",
+                  "category": "sneakers",
+                  "title": "Prism Street Runner",
+                  "text": "Chunky cushioned sole · Mesh panels",
+                  "price": "₹3,799",
+                  "stars": 4.7,
+                  "reviews": 221,
+                  "image": "/images/product-prism-runner.webp",
+                  "imageAlt": "A pair of chunky white sneakers with mint, orange and purple panels and red laces on a white block"
+                },
+                {
+                  "id": "milano-bit-loafer",
+                  "category": "formal",
+                  "tag": "Bestseller",
+                  "title": "Milano Bit Loafer",
+                  "text": "Suede upper · Gold horsebit",
+                  "price": "₹4,799",
+                  "stars": 4.9,
+                  "reviews": 267,
+                  "image": "/images/product-milano-loafer.webp",
+                  "imageAlt": "A pair of tan suede loafers with gold horsebit buckles seen from above on a white background"
+                },
+                {
+                  "id": "soho-suede-mule",
+                  "category": "women",
+                  "tag": "Sale",
+                  "title": "Soho Suede Mule",
+                  "text": "Wide suede band · Low block heel",
+                  "price": "₹2,699",
+                  "oldPrice": "₹3,199",
+                  "stars": 4.6,
+                  "reviews": 74,
+                  "image": "/images/product-soho-mule.webp",
+                  "imageAlt": "A pair of black suede open-toe mules with a wide band on a white background"
+                },
+                {
+                  "id": "ridge-lace-up-boot",
+                  "category": "boots",
+                  "title": "Ridge Lace-Up Boot",
+                  "text": "Waxed leather · Grip rubber sole",
+                  "price": "₹6,499",
+                  "stars": 4.8,
+                  "reviews": 131,
+                  "image": "/images/product-ridge-boot.webp",
+                  "imageAlt": "A pair of dark brown leather lace-up boots on a white surface against a dark background"
+                }
+              ]
+            }
+          }
+        },
+        "About": {
+          "variants": {
+            "FootwearAbout1": {
+              "id": "about",
+              "label": "Our Story",
+              "titleTop": "Made by hand,",
+              "titleAccent": "worn for years",
+              "description": "Stridova started in 2012 as a two-bench workshop. Today sixty craftspeople still cut, last and finish every pair by hand, in small batches, so nothing leaves the bench until it feels right.",
+              "features": [
+                {
+                  "id": "handmade",
+                  "icon": "TbHammer",
+                  "title": "Hand-lasted in small batches",
+                  "text": "Each pair is shaped over a wooden last and finished by one craftsperson."
+                },
+                {
+                  "id": "materials",
+                  "icon": "TbLeaf",
+                  "title": "Responsibly sourced materials",
+                  "text": "Leather from certified tanneries, recycled knits and natural rubber soles."
+                }
+              ],
+              "badge": {
+                "value": "12+",
+                "label": "Years of\nshoemaking"
+              },
+              "primaryImage": "/images/about-shoemaker-last.webp",
+              "primaryImageAlt": "A shoemaker carving a blue shoe last with a small knife at a worn workbench",
+              "secondaryImage": "/images/about-pattern-cutting.webp",
+              "secondaryImageAlt": "Hands tracing a shoe sole pattern with a pen on a piece of suede leather"
+            }
+          }
+        },
+        "Why": {
+          "variants": {
+            "FootwearWhy1": {
+              "id": "why",
+              "label": "Why Choose Us",
+              "titleTop": "Comfort you feel",
+              "titleAccent": "in every step",
+              "description": "Small details make the difference between shoes you own and shoes you live in.",
+              "items": [
+                {
+                  "id": "cushion",
+                  "icon": "TbCloud",
+                  "title": "Cloud-soft insoles",
+                  "text": "Memory foam footbeds that keep their bounce after months of daily wear."
+                },
+                {
+                  "id": "breathable",
+                  "icon": "TbWind",
+                  "title": "Breathable linings",
+                  "text": "Leather and mesh linings keep your feet cool from morning to night."
+                },
+                {
+                  "id": "grip",
+                  "icon": "TbShoe",
+                  "title": "Grip that lasts",
+                  "text": "Natural rubber soles with deep treads for wet streets and smooth floors."
+                },
+                {
+                  "id": "exchange",
+                  "icon": "TbRefresh",
+                  "title": "Free 30-day exchange",
+                  "text": "Wrong size? Swap it for free within 30 days, no questions asked."
+                }
+              ],
+              "badge": {
+                "value": "98%",
+                "label": "of customers\nwould buy again"
+              },
+              "image": "/images/why-loafers.webp",
+              "imageAlt": "A pair of brown leather penny loafers resting on a round black stool against a grey wall"
+            }
+          }
+        },
+        "Testimonials": {
+          "variants": {
+            "FootwearTestimonials1": {
+              "id": "testimonials",
+              "label": "Testimonials",
+              "titleTop": "Happy feet,",
+              "titleAccent": "honest words",
+              "rating": 4.8,
+              "ratingText": "from 3,200+ verified reviews",
+              "ratingLabel": "{stars} out of 5 stars",
+              "productLabel": "Bought",
+              "items": [
+                {
+                  "id": "priya-sharma",
+                  "quote": "I wore the Rosa platforms to a full-day wedding and danced all night. No blisters, no aching feet, and people kept asking where they were from.",
+                  "name": "Priya Sharma",
+                  "role": "Delhi",
+                  "productId": "rosa-platform",
+                  "stars": 5,
+                  "image": "/images/review-priya.webp",
+                  "imageAlt": "Priya Sharma laughing with long dark hair by the sea"
+                },
+                {
+                  "id": "arjun-mehta",
+                  "quote": "The Heritage Oxfords look like they cost twice the price. After six months of office wear the sole still feels new, and the leather only got better.",
+                  "name": "Arjun Mehta",
+                  "role": "Mumbai",
+                  "productId": "heritage-oxford",
+                  "stars": 5,
+                  "image": "/images/review-arjun.webp",
+                  "imageAlt": "Arjun Mehta smiling widely in a navy sweater"
+                },
+                {
+                  "id": "meera-iyer",
+                  "quote": "I ordered the wrong size and they swapped it in three days, free. The Aero Pulse is now my everyday shoe for long walks and the gym.",
+                  "name": "Meera Iyer",
+                  "role": "Bengaluru",
+                  "productId": "aero-pulse-runner",
+                  "stars": 5,
+                  "image": "/images/review-meera.webp",
+                  "imageAlt": "Meera Iyer laughing with long brown hair in a park"
+                }
+              ]
+            }
+          }
+        },
+        "Faq": {
+          "variants": {
+            "FootwearFaq1": {
+              "id": "faq",
+              "label": "FAQ",
+              "titleTop": "Good questions,",
+              "titleAccent": "quick answers",
+              "description": "What customers usually ask before ordering their first pair.",
+              "help": {
+                "icon": "TbHeadset",
+                "title": "Not sure about your size?",
+                "text": "Our fit experts reply within the hour, every day of the week.",
+                "buttonText": "Call {phone}",
+                "buttonContactId": "phone",
+                "buttonIcon": "TbPhone"
+              },
+              "items": [
+                {
+                  "id": "sizing",
+                  "question": "How do I find the right size?",
+                  "answer": "Measure your foot in the evening and match the length to our size chart. Between two sizes? Pick the larger one, or call us and we will help you choose."
+                },
+                {
+                  "id": "exchange",
+                  "question": "Can I exchange or return my shoes?",
+                  "answer": "Yes. Unworn shoes can be exchanged for another size or returned within 30 days. Size exchanges are always free."
+                },
+                {
+                  "id": "delivery",
+                  "question": "How long does delivery take?",
+                  "answer": "Orders ship within 24 hours and arrive in 2–5 working days in most cities. You get a tracking link by SMS and email."
+                },
+                {
+                  "id": "care",
+                  "question": "How should I care for leather shoes?",
+                  "answer": "Wipe them with a soft dry cloth, use a cream polish once a month and keep them on shoe trees so they hold their shape."
+                },
+                {
+                  "id": "bulk",
+                  "question": "Do you take bulk or corporate orders?",
+                  "answer": "We do. Teams, schools and events get special prices from 25 pairs, with a different size for every person."
+                }
+              ]
+            }
+          }
+        },
+        "Contact": {
+          "variants": {
+            "FootwearContact1": {
+              "id": "contact",
+              "label": "Contact Us",
+              "titleTop": "Let’s find",
+              "titleAccent": "your next pair",
+              "description": "Message us about an order, your size or a bulk enquiry, or visit the flagship store to try every style.",
+              "info": {
+                "title": "Visit or reach us"
+              },
+              "form": {
+                "title": "Send us a message"
+              }
+            }
+          }
+        },
+        "EnquiryForm": {
+          "variants": {
+            "FootwearEnquiryForm1": {
+              "fields": {
+                "name": {
+                  "placeholder": "Full name *",
+                  "icon": "TbUser"
+                },
+                "phone": {
+                  "placeholder": "Phone *",
+                  "icon": "TbPhone"
+                },
+                "email": {
+                  "placeholder": "Email *",
+                  "icon": "TbMail"
+                },
+                "topic": {
+                  "placeholder": "How can we help? *",
+                  "icon": "TbHelpCircle"
+                },
+                "style": {
+                  "placeholder": "Style (optional)",
+                  "icon": "TbShoe"
+                },
+                "size": {
+                  "placeholder": "Size (optional)",
+                  "icon": "TbRuler2"
+                },
+                "message": {
+                  "placeholder": "Your message (optional)",
+                  "icon": "TbMessage2"
+                }
+              },
+              "topicOptions": [
+                "Place an order",
+                "Help with sizing",
+                "Exchange or return",
+                "Bulk or corporate order",
+                "Visit the store"
+              ],
+              "sizeOptions": [
+                "UK 3",
+                "UK 4",
+                "UK 5",
+                "UK 6",
+                "UK 7",
+                "UK 8",
+                "UK 9",
+                "UK 10",
+                "UK 11"
+              ],
+              "button": "Send Message",
+              "sending": "Sending...",
+              "note": "We reply within one working day.",
+              "successTitle": "Thank you, {name}!",
+              "success": "Your message is in. Our team will get back to you within one working day.",
+              "closeLabel": "Close message"
+            }
+          }
+        }
+      },
+      "templateComponents": {
+        "template-1": {
+          "shared": {
+            "Header": "FootwearHeader1",
+            "Footer": "common.Footer"
+          },
+          "pages": {
+            "home": {
+              "components": [
+                {
+                  "key": "Hero",
+                  "component": "FootwearHero1"
+                },
+                {
+                  "key": "Categories",
+                  "component": "FootwearCategories1"
+                },
+                {
+                  "key": "Products",
+                  "component": "FootwearProducts1"
+                },
+                {
+                  "key": "About",
+                  "component": "FootwearAbout1"
+                },
+                {
+                  "key": "Why",
+                  "component": "FootwearWhy1"
+                },
+                {
+                  "key": "Testimonials",
+                  "component": "FootwearTestimonials1"
+                },
+                {
+                  "key": "Faq",
+                  "component": "FootwearFaq1"
+                },
+                {
+                  "key": "Contact",
+                  "component": "FootwearContact1"
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}
