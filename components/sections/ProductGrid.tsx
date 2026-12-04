@@ -13,8 +13,9 @@ type ProductCardProps = {
 };
 
 /**
- * A white card: the square photo (it zooms in a little on hover); the category in small capitals; the name, the materials (from 640px up), the price (with the old price struck through on sale) and an outlined
- * "Contact Us" pill (a message icon) that fills oxblood on hover. It leads to the enquiry form and picks the product there.
+ * A white card: the square photo (it zooms in a little on hover); the category in small capitals; the name, the
+ * materials (from 640px up), the price (with the old price struck through on sale) and an outlined "Contact Us" pill
+ * (a message icon) that fills oxblood on hover. It leads to the enquiry form and picks the product there.
  * Cards that appear after a filter change fade in.
  */
 const ProductCard = ({ item, data, category }: ProductCardProps) => (
