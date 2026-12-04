@@ -126,13 +126,10 @@ export interface CategoriesData {
 export interface ProductItem {
   id: string;
   category: string;
-  tag?: string;
   title: string;
   text: string;
   price: string;
   oldPrice?: string;
-  stars: number;
-  reviews: number;
   image: string;
   imageAlt: string;
 }
@@ -145,7 +142,6 @@ export interface ProductsData {
   description: string;
   filtersLabel: string;
   allLabel: string;
-  ratingLabel: string;
   detailsText: string;
   detailsUrl: string;
   items: ProductItem[];
